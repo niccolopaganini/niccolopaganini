@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> இருவேறு உலகத்து இயற்கை திருவேறு தெள்ளிய ராதலும் வேறு.  
+> தொட்டனைத் தூறும் மணற்கேணி மாந்தர்க்குக் கற்றனைத் தூறும் அறிவு.  
 >
-> *Two fold the fashion of the world: some live in fortune's light; While other some have souls in wisdom's radiance bright.*
+> *In sandy soil, when deep you delve, you reach the springs below; The more you learn, the freer streams of wisdom flow.*
 
-*ஊழ் · அறத்துப்பால்*  
-<sub>Kural #374 · November 28, 2026</sub>
+*கல்வி · பொருட்பால்*  
+<sub>Kural #396 · November 29, 2026</sub>
 <!-- KURAL:END -->
 
 
