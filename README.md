@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> தொட்டனைத் தூறும் மணற்கேணி மாந்தர்க்குக் கற்றனைத் தூறும் அறிவு.  
+> வில்லேர் உழவர் பகைகொளினும் கொள்ளற்க சொல்லேர் உழவர் பகை.  
 >
-> *In sandy soil, when deep you delve, you reach the springs below; The more you learn, the freer streams of wisdom flow.*
+> *Although you hate incur of those whose ploughs are bows, Make not the men whose ploughs are words your foes!*
 
-*கல்வி · பொருட்பால்*  
-<sub>Kural #396 · November 29, 2026</sub>
+*பகைத்திறந்தெரிதல் · பொருட்பால்*  
+<sub>Kural #872 · November 30, 2026</sub>
 <!-- KURAL:END -->
 
 
