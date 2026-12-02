@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> வில்லேர் உழவர் பகைகொளினும் கொள்ளற்க சொல்லேர் உழவர் பகை.  
+> உழவினார் கைம்மடங்கின் இல்லை விழைவதூஉம் விட்டேம்என் பார்க்கும் நிலை.  
 >
-> *Although you hate incur of those whose ploughs are bows, Make not the men whose ploughs are words your foes!*
+> *For those who 've left what all men love no place is found, When they with folded hands remain who till the ground.*
 
-*பகைத்திறந்தெரிதல் · பொருட்பால்*  
-<sub>Kural #872 · November 30, 2026</sub>
+*உழவு · பொருட்பால்*  
+<sub>Kural #1036 · December 02, 2026</sub>
 <!-- KURAL:END -->
 
 
