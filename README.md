@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> உழவினார் கைம்மடங்கின் இல்லை விழைவதூஉம் விட்டேம்என் பார்க்கும் நிலை.  
+> கொடுத்தும் கொளல்வேண்டும் மன்ற அடுத்திருந்து மாணாத செய்வான் பகை.  
 >
-> *For those who 've left what all men love no place is found, When they with folded hands remain who till the ground.*
+> *Unseemly are his deeds, yet proffering aid, the man draws nigh: His hate- 'tis cheap at any price- be sure to buy!*
 
-*உழவு · பொருட்பால்*  
-<sub>Kural #1036 · December 02, 2026</sub>
+*பகைமாட்சி · பொருட்பால்*  
+<sub>Kural #867 · December 03, 2026</sub>
 <!-- KURAL:END -->
 
 
