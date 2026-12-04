@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> கொடுத்தும் கொளல்வேண்டும் மன்ற அடுத்திருந்து மாணாத செய்வான் பகை.  
+> இல்லாரை எல்லாரும் எள்ளுவர் செல்வரை எல்லாரும் செய்வர் சிறப்பு.  
 >
-> *Unseemly are his deeds, yet proffering aid, the man draws nigh: His hate- 'tis cheap at any price- be sure to buy!*
+> *Those who have nought all will despise; All raise the wealthy to the skies.*
 
-*பகைமாட்சி · பொருட்பால்*  
-<sub>Kural #867 · December 03, 2026</sub>
+*பொருள்செயல்வகை · பொருட்பால்*  
+<sub>Kural #752 · December 04, 2026</sub>
 <!-- KURAL:END -->
 
 
