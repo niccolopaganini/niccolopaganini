@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> இல்லாரை எல்லாரும் எள்ளுவர் செல்வரை எல்லாரும் செய்வர் சிறப்பு.  
+> மனமாணா உட்பகை தோன்றின் இனமாணா ஏதம் பலவும் தரும்.  
 >
-> *Those who have nought all will despise; All raise the wealthy to the skies.*
+> *If secret enmities arise that minds pervert, Then even kin unkind will work thee grievous hurt.*
 
-*பொருள்செயல்வகை · பொருட்பால்*  
-<sub>Kural #752 · December 04, 2026</sub>
+*உட்பகை · பொருட்பால்*  
+<sub>Kural #884 · December 05, 2026</sub>
 <!-- KURAL:END -->
 
 
