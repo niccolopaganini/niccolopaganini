@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> மனமாணா உட்பகை தோன்றின் இனமாணா ஏதம் பலவும் தரும்.  
+> தணந்தமை சால அறிவிப்ப போலும் மணந்தநாள் வீங்கிய தோள்.  
 >
-> *If secret enmities arise that minds pervert, Then even kin unkind will work thee grievous hurt.*
+> *These withered arms, desertion's pangs abundantly display, That swelled with joy on that glad nuptial day.*
 
-*உட்பகை · பொருட்பால்*  
-<sub>Kural #884 · December 05, 2026</sub>
+*உறுப்புநலனழிதல் · காமத்துப்பால்*  
+<sub>Kural #1233 · December 06, 2026</sub>
 <!-- KURAL:END -->
 
 
