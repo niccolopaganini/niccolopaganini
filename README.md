@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> தணந்தமை சால அறிவிப்ப போலும் மணந்தநாள் வீங்கிய தோள்.  
+> இமைப்பின் கரப்பாக்கு அறிவல் அனைத்திற்கே ஏதிலர் என்னும்இவ் வூர்.  
 >
-> *These withered arms, desertion's pangs abundantly display, That swelled with joy on that glad nuptial day.*
+> *I fear his form to hide, nor close my eyes: 'Her love estranged is gone!' the village cries.*
 
-*உறுப்புநலனழிதல் · காமத்துப்பால்*  
-<sub>Kural #1233 · December 06, 2026</sub>
+*காதற்சிறப்புரைத்தல் · காமத்துப்பால்*  
+<sub>Kural #1129 · December 07, 2026</sub>
 <!-- KURAL:END -->
 
 
