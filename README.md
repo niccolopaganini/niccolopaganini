@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> இமைப்பின் கரப்பாக்கு அறிவல் அனைத்திற்கே ஏதிலர் என்னும்இவ் வூர்.  
+> எரியால் சுடப்படினும் உய்வுண்டாம் உய்யார் பெரியார்ப் பிழைத்தொழுகு வார்.  
 >
-> *I fear his form to hide, nor close my eyes: 'Her love estranged is gone!' the village cries.*
+> *Though in the conflagration caught, he may escape from thence: He 'scapes not who in life to great ones gives offence.*
 
-*காதற்சிறப்புரைத்தல் · காமத்துப்பால்*  
-<sub>Kural #1129 · December 07, 2026</sub>
+*பெரியாரைப் பிழையாமை · பொருட்பால்*  
+<sub>Kural #896 · December 08, 2026</sub>
 <!-- KURAL:END -->
 
 
