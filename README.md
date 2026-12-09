@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> எரியால் சுடப்படினும் உய்வுண்டாம் உய்யார் பெரியார்ப் பிழைத்தொழுகு வார்.  
+> கெடுப்பதூஉம் கெட்டார்க்குச் சார்வாய்மற் றாங்கே எடுப்பதூஉம் எல்லாம் மழை.  
 >
-> *Though in the conflagration caught, he may escape from thence: He 'scapes not who in life to great ones gives offence.*
+> *'Tis rain works all: it ruin spreads, then timely aid supplies; As, in the happy days before, it bids the ruined rise.*
 
-*பெரியாரைப் பிழையாமை · பொருட்பால்*  
-<sub>Kural #896 · December 08, 2026</sub>
+*வான்சிறப்பு · அறத்துப்பால்*  
+<sub>Kural #15 · December 09, 2026</sub>
 <!-- KURAL:END -->
 
 
