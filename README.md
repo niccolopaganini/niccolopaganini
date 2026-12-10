@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> கெடுப்பதூஉம் கெட்டார்க்குச் சார்வாய்மற் றாங்கே எடுப்பதூஉம் எல்லாம் மழை.  
+> எல்லார்க்கும் எல்லாம் நிகழ்பவை எஞ்ஞான்றும் வல்லறிதல் வேந்தன் தொழில்.  
 >
-> *'Tis rain works all: it ruin spreads, then timely aid supplies; As, in the happy days before, it bids the ruined rise.*
+> *Each day, of every subject every deed, 'Tis duty of the king to learn with speed.*
 
-*வான்சிறப்பு · அறத்துப்பால்*  
-<sub>Kural #15 · December 09, 2026</sub>
+*ஒற்றாடல் · பொருட்பால்*  
+<sub>Kural #582 · December 10, 2026</sub>
 <!-- KURAL:END -->
 
 
