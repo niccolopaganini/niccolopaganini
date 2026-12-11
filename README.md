@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> எல்லார்க்கும் எல்லாம் நிகழ்பவை எஞ்ஞான்றும் வல்லறிதல் வேந்தன் தொழில்.  
+> இண்ருழ்த்தும் நாறா மலரனையர் கற்றது உணர விரித்துரையா தார்.  
 >
-> *Each day, of every subject every deed, 'Tis duty of the king to learn with speed.*
+> *Like scentless flower in blooming garland bound Are men who can't their lore acquired to other's ears expound.*
 
-*ஒற்றாடல் · பொருட்பால்*  
-<sub>Kural #582 · December 10, 2026</sub>
+*சொல்வன்மை · பொருட்பால்*  
+<sub>Kural #650 · December 11, 2026</sub>
 <!-- KURAL:END -->
 
 
