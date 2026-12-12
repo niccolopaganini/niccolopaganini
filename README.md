@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> இண்ருழ்த்தும் நாறா மலரனையர் கற்றது உணர விரித்துரையா தார்.  
+> இன்பத்துள் இன்பம் பயக்கும் இகலென்னும் துன்பத்துள் துன்பங் கெடின்.  
 >
-> *Like scentless flower in blooming garland bound Are men who can't their lore acquired to other's ears expound.*
+> *Joy of joys abundant grows, When malice dies that woe of woes.*
 
-*சொல்வன்மை · பொருட்பால்*  
-<sub>Kural #650 · December 11, 2026</sub>
+*இகல் · பொருட்பால்*  
+<sub>Kural #854 · December 12, 2026</sub>
 <!-- KURAL:END -->
 
 
