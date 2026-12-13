@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> இன்பத்துள் இன்பம் பயக்கும் இகலென்னும் துன்பத்துள் துன்பங் கெடின்.  
+> இரந்தும் உயிர்வாழ்தல் வேண்டின் பரந்து கெடுக உலகியற்றி யான்.  
 >
-> *Joy of joys abundant grows, When malice dies that woe of woes.*
+> *If he that shaped the world desires that men should begging go, Through life's long course, let him a wanderer be and perish so.*
 
-*இகல் · பொருட்பால்*  
-<sub>Kural #854 · December 12, 2026</sub>
+*இரவச்சம் · பொருட்பால்*  
+<sub>Kural #1062 · December 13, 2026</sub>
 <!-- KURAL:END -->
 
 
