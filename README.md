@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> இரந்தும் உயிர்வாழ்தல் வேண்டின் பரந்து கெடுக உலகியற்றி யான்.  
+> பழகிய நட்பெவன் செய்யுங் கெழுதகைமை செய்தாங்கு அமையாக் கடை.  
 >
-> *If he that shaped the world desires that men should begging go, Through life's long course, let him a wanderer be and perish so.*
+> *When to familiar acts men kind response refuse, What fruit from ancient friendship's use?*
 
-*இரவச்சம் · பொருட்பால்*  
-<sub>Kural #1062 · December 13, 2026</sub>
+*பழைமை · பொருட்பால்*  
+<sub>Kural #803 · December 14, 2026</sub>
 <!-- KURAL:END -->
 
 
