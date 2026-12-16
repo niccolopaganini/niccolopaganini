@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> ஒறுத்தார்க்கு ஒருநாளை இன்பம் பொறுத்தார்க்குப் பொன்றுந் துணையும் புகழ்.  
+> கொடுப்பது அழுக்கறுப்பான் சுற்றம் உடுப்பதூஉம் உண்பதூஉம் இன்றிக் கெடும்.  
 >
-> *Who wreak their wrath have pleasure for a day; Who bear have praise till earth shall pass away.*
+> *Who scans good gifts to others given with envious eye, His kin, with none to clothe or feed them, surely die.*
 
-*பொறையுடைமை · அறத்துப்பால்*  
-<sub>Kural #156 · December 16, 2026</sub>
+*அழுக்காறாமை · அறத்துப்பால்*  
+<sub>Kural #166 · December 16, 2026</sub>
 <!-- KURAL:END -->
 
 
