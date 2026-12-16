@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> பழகிய நட்பெவன் செய்யுங் கெழுதகைமை செய்தாங்கு அமையாக் கடை.  
+> ஒறுத்தார்க்கு ஒருநாளை இன்பம் பொறுத்தார்க்குப் பொன்றுந் துணையும் புகழ்.  
 >
-> *When to familiar acts men kind response refuse, What fruit from ancient friendship's use?*
+> *Who wreak their wrath have pleasure for a day; Who bear have praise till earth shall pass away.*
 
-*பழைமை · பொருட்பால்*  
-<sub>Kural #803 · December 14, 2026</sub>
+*பொறையுடைமை · அறத்துப்பால்*  
+<sub>Kural #156 · December 16, 2026</sub>
 <!-- KURAL:END -->
 
 
