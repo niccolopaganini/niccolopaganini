@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> கொடுப்பது அழுக்கறுப்பான் சுற்றம் உடுப்பதூஉம் உண்பதூஉம் இன்றிக் கெடும்.  
+> ஒட்டார்பின் சென்றொருவன் வாழ்தலின் அந்நிலையே கெட்டான் எனப்படுதல் நன்று.  
 >
-> *Who scans good gifts to others given with envious eye, His kin, with none to clothe or feed them, surely die.*
+> *Better 'twere said, 'He's perished!' than to gain The means to live, following in foeman's train.*
 
-*அழுக்காறாமை · அறத்துப்பால்*  
-<sub>Kural #166 · December 16, 2026</sub>
+*மானம் · பொருட்பால்*  
+<sub>Kural #967 · December 17, 2026</sub>
 <!-- KURAL:END -->
 
 
