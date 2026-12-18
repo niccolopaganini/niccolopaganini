@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> ஒட்டார்பின் சென்றொருவன் வாழ்தலின் அந்நிலையே கெட்டான் எனப்படுதல் நன்று.  
+> உவப்பத் தலைக்கூடி உள்ளப் பிரிதல் அனைத்தே புலவர் தொழில்.  
 >
-> *Better 'twere said, 'He's perished!' than to gain The means to live, following in foeman's train.*
+> *You meet with joy, with pleasant thought you part; Such is the learned scholar's wonderous art!*
 
-*மானம் · பொருட்பால்*  
-<sub>Kural #967 · December 17, 2026</sub>
+*கல்வி · பொருட்பால்*  
+<sub>Kural #394 · December 18, 2026</sub>
 <!-- KURAL:END -->
 
 
