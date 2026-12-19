@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> உவப்பத் தலைக்கூடி உள்ளப் பிரிதல் அனைத்தே புலவர் தொழில்.  
+> உறாஅ தவர்போல் சொலினும் செறாஅர்சொல் ஒல்லை உணரப் படும்.  
 >
-> *You meet with joy, with pleasant thought you part; Such is the learned scholar's wonderous art!*
+> *Though with their lips affection they disown, Yet, when they hate us not, 'tis quickly known.*
 
-*கல்வி · பொருட்பால்*  
-<sub>Kural #394 · December 18, 2026</sub>
+*குறிப்பறிதல் · காமத்துப்பால்*  
+<sub>Kural #1096 · December 19, 2026</sub>
 <!-- KURAL:END -->
 
 
