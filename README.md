@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> உறாஅ தவர்போல் சொலினும் செறாஅர்சொல் ஒல்லை உணரப் படும்.  
+> சூழ்ச்சி முடிவு துணிவெய்தல் அத்துணிவு தாழ்ச்சியுள் தங்குதல் தீது.  
 >
-> *Though with their lips affection they disown, Yet, when they hate us not, 'tis quickly known.*
+> *Resolve is counsel's end, If resolutions halt In weak delays, still unfulfilled, 'tis grievous fault.*
 
-*குறிப்பறிதல் · காமத்துப்பால்*  
-<sub>Kural #1096 · December 19, 2026</sub>
+*வினைசெயல்வகை · பொருட்பால்*  
+<sub>Kural #671 · December 20, 2026</sub>
 <!-- KURAL:END -->
 
 
