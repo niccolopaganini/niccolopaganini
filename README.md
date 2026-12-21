@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> சூழ்ச்சி முடிவு துணிவெய்தல் அத்துணிவு தாழ்ச்சியுள் தங்குதல் தீது.  
+> இனிய உளவாக இன்னாத கூறல் கனிஇருப்பக் காய்கவர்ந் தற்று.  
 >
-> *Resolve is counsel's end, If resolutions halt In weak delays, still unfulfilled, 'tis grievous fault.*
+> *When pleasant words are easy, bitter words to use, Is, leaving sweet ripe fruit, the sour unripe to choose.*
 
-*வினைசெயல்வகை · பொருட்பால்*  
-<sub>Kural #671 · December 20, 2026</sub>
+*இனியவைகூறல் · அறத்துப்பால்*  
+<sub>Kural #100 · December 21, 2026</sub>
 <!-- KURAL:END -->
 
 
