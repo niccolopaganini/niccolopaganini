@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> இனிய உளவாக இன்னாத கூறல் கனிஇருப்பக் காய்கவர்ந் தற்று.  
+> நிணந்தீயில் இட்டன்ன நெஞ்சினார்க்கு உண்டோ புணர்ந்தூடி நிற்பேம் எனல்.  
 >
-> *When pleasant words are easy, bitter words to use, Is, leaving sweet ripe fruit, the sour unripe to choose.*
+> *'We 'll stand aloof and then embrace': is this for them to say, Whose hearts are as the fat that in the blaze dissolves away?*
 
-*இனியவைகூறல் · அறத்துப்பால்*  
-<sub>Kural #100 · December 21, 2026</sub>
+*நிறையழிதல் · காமத்துப்பால்*  
+<sub>Kural #1260 · December 22, 2026</sub>
 <!-- KURAL:END -->
 
 
