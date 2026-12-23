@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> நிணந்தீயில் இட்டன்ன நெஞ்சினார்க்கு உண்டோ புணர்ந்தூடி நிற்பேம் எனல்.  
+> அழிவதூஉம் ஆவதூஉம் ஆகி வழிபயக்கும் ஊதியமும் சூழ்ந்து செயல்.  
 >
-> *'We 'll stand aloof and then embrace': is this for them to say, Whose hearts are as the fat that in the blaze dissolves away?*
+> *Expenditure, return, and profit of the deed In time to come; weigh these- than to the act proceed.*
 
-*நிறையழிதல் · காமத்துப்பால்*  
-<sub>Kural #1260 · December 22, 2026</sub>
+*தெரிந்துசெயல்வகை · பொருட்பால்*  
+<sub>Kural #461 · December 23, 2026</sub>
 <!-- KURAL:END -->
 
 
