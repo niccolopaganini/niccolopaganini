@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> அழிவதூஉம் ஆவதூஉம் ஆகி வழிபயக்கும் ஊதியமும் சூழ்ந்து செயல்.  
+> பொருளானாம் எல்லாமென்று ஈயாது இவறும் மருளானாம் மாணாப் பிறப்பு  
 >
-> *Expenditure, return, and profit of the deed In time to come; weigh these- than to the act proceed.*
+> *Who giving nought, opines from wealth all blessing springs, Degraded birth that doting miser's folly brings.*
 
-*தெரிந்துசெயல்வகை · பொருட்பால்*  
-<sub>Kural #461 · December 23, 2026</sub>
+*நன்றியில்செல்வம் · பொருட்பால்*  
+<sub>Kural #1002 · December 24, 2026</sub>
 <!-- KURAL:END -->
 
 
