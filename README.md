@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> பொருளானாம் எல்லாமென்று ஈயாது இவறும் மருளானாம் மாணாப் பிறப்பு  
+> புல்லவையுள் பொச்சாந்தும் சொல்லற்க நல்லவையுள் நன்குசலச் சொல்லு வார்.  
 >
-> *Who giving nought, opines from wealth all blessing springs, Degraded birth that doting miser's folly brings.*
+> *In councils of the good, who speak good things with penetrating power, In councils of the mean, let them say nought, e'en in oblivious hour.*
 
-*நன்றியில்செல்வம் · பொருட்பால்*  
-<sub>Kural #1002 · December 24, 2026</sub>
+*அவையறிதல் · பொருட்பால்*  
+<sub>Kural #719 · December 25, 2026</sub>
 <!-- KURAL:END -->
 
 
