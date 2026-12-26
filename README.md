@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> புல்லவையுள் பொச்சாந்தும் சொல்லற்க நல்லவையுள் நன்குசலச் சொல்லு வார்.  
+> எல்லார்க்கும் எல்லாம் நிகழ்பவை எஞ்ஞான்றும் வல்லறிதல் வேந்தன் தொழில்.  
 >
-> *In councils of the good, who speak good things with penetrating power, In councils of the mean, let them say nought, e'en in oblivious hour.*
+> *Each day, of every subject every deed, 'Tis duty of the king to learn with speed.*
 
-*அவையறிதல் · பொருட்பால்*  
-<sub>Kural #719 · December 25, 2026</sub>
+*ஒற்றாடல் · பொருட்பால்*  
+<sub>Kural #582 · December 26, 2026</sub>
 <!-- KURAL:END -->
 
 
