@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> எல்லார்க்கும் எல்லாம் நிகழ்பவை எஞ்ஞான்றும் வல்லறிதல் வேந்தன் தொழில்.  
+> தீயவை செய்தார் கெடுதல் நிழல்தன்னை வீயாது அஇஉறைந் தற்று.  
 >
-> *Each day, of every subject every deed, 'Tis duty of the king to learn with speed.*
+> *Man's shadow dogs his steps where'er he wends; Destruction thus on sinful deeds attends.*
 
-*ஒற்றாடல் · பொருட்பால்*  
-<sub>Kural #582 · December 26, 2026</sub>
+*தீவினையச்சம் · அறத்துப்பால்*  
+<sub>Kural #208 · December 27, 2026</sub>
 <!-- KURAL:END -->
 
 
