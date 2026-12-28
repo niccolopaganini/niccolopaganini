@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> தீயவை செய்தார் கெடுதல் நிழல்தன்னை வீயாது அஇஉறைந் தற்று.  
+> பற்றற்ற கண்ணே பிறப்பறுக்கும் மற்று நிலையாமை காணப் படும்.  
 >
-> *Man's shadow dogs his steps where'er he wends; Destruction thus on sinful deeds attends.*
+> *When that which clings falls off, severed is being's tie; All else will then be seen as instability.*
 
-*தீவினையச்சம் · அறத்துப்பால்*  
-<sub>Kural #208 · December 27, 2026</sub>
+*துறவு · அறத்துப்பால்*  
+<sub>Kural #349 · December 28, 2026</sub>
 <!-- KURAL:END -->
 
 
