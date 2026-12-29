@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> பற்றற்ற கண்ணே பிறப்பறுக்கும் மற்று நிலையாமை காணப் படும்.  
+> இன்பம் விழையான் வினைவிழைவான் தன்கேளிர் துன்பம் துடைத்தூன்றும் தூண்.  
 >
-> *When that which clings falls off, severed is being's tie; All else will then be seen as instability.*
+> *Whose heart delighteth not in pleasure, but in action finds delight, He wipes away his kinsmen's grief and stands the pillar of their might.*
 
-*துறவு · அறத்துப்பால்*  
-<sub>Kural #349 · December 28, 2026</sub>
+*ஆள்வினையுடைமை · பொருட்பால்*  
+<sub>Kural #615 · December 29, 2026</sub>
 <!-- KURAL:END -->
 
 
