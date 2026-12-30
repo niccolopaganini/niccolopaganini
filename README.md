@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> இன்பம் விழையான் வினைவிழைவான் தன்கேளிர் துன்பம் துடைத்தூன்றும் தூண்.  
+> குறித்தது கூறாமைக் கொள்வாரோ டேனை உறுப்போ ரனையரால் வேறு.  
 >
-> *Whose heart delighteth not in pleasure, but in action finds delight, He wipes away his kinsmen's grief and stands the pillar of their might.*
+> *Who reads what's shown by signs, though words unspoken be, In form may seem as other men, in function nobler far is he.*
 
-*ஆள்வினையுடைமை · பொருட்பால்*  
-<sub>Kural #615 · December 29, 2026</sub>
+*குறிப்பறிதல் · பொருட்பால்*  
+<sub>Kural #704 · December 30, 2026</sub>
 <!-- KURAL:END -->
 
 
