@@ -14,7 +14,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nvsr0210)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/niccolopaganini)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://nvsr.life)
-[![Calendly](https://img.shields.io/badge/Calendly-006BFF?style=for-the-badge&logo=calendly&logoColor=white)]([https://calendly.com](https://calendly.com/hello-nvsr/30min))
+[![Calendly](https://img.shields.io/badge/Calendly-006BFF?style=for-the-badge&logo=calendly&logoColor=white)](https://calendly.com/hello-nvsr/30min)
 
 </div>
 
@@ -37,9 +37,9 @@
 
 ## `> Who Am I`
 
-I'm **Nitish V**, an engineer who builds things that sit at the intersection of **machine learning**, and **real-world impact**. I hold an **MS in Computer Science** from the **University of Colorado Boulder** (SKO Buffs!), and I've spent my career so far writing software that ranges from preventing elderly patients from falling to matching limit orders in microseconds.
+I'm **Nitish V**, an engineer who builds things that sit at the intersection of **machine learning** and **real-world impact**. I hold an **MS in Computer Science** from the **University of Colorado Boulder** (SKO Buffs!), and I've spent my career so far writing software that ranges from preventing elderly patients from falling to matching limit orders in microseconds.
 
-Currently at **JPMorgan Chase** building event-driven microservices that process real-time financial data. Previously at an AI stealth startup, taking products from idea to production. 
+Currently a **Senior Software Engineer** at **Virtusa**, building event-driven systems for **JPMorganChase** that process real-time financial data. Previously at an AI healthcare startup, taking products from idea to production. 
 
 I don't just write code. I build systems that *matter*.
 
@@ -47,44 +47,51 @@ I don't just write code. I build systems that *matter*.
 
 ## `> What I am currently working on`
 
-#### I recently completed my work on this Thirukkural - I implemented a Gacha system to pick one so as to never run out of options. Check it out and share your thoughts!
+#### I just finished three financial engineering projects: a matching engine in C++20, a live market data pipeline in Java, and a backtest of a moving-average strategy on 90 years of US market data. Excited to share them soon!
 
-#### I am also finetuning a couple of my projects that's related to financial engineering. Excited to share soon!
+#### The Thirukkural above is picked by a Gacha system I built, so the same ones don't keep coming back. Check it out and share your thoughts!
 
 ---
 
 ## `> cat career/current_stack`
 
 ```yaml
-Languages: [ Python, C/ C++, Java, JavaScript/TypeScript, R, SQL ]
+Languages: [ Python, Java, C/C++, JavaScript/TypeScript, Swift, SQL, R ]
 
-ML/ AI:
-  Frameworks:      [ TensorFlow, PyTorch, scikit-learn, LightAutoML ]
-  Computer Vision: [ YOLO, InsightFace, OpenCV, MediaPipe ]
-  NLP:             [ LLMs, Transformers, NLP pipelines ]
-  Tools:           [ Pandas, NumPy, Jupyter, Matplotlib, Tableau ]
+ML/AI:
+  Frameworks:      [ PyTorch, TensorFlow, scikit-learn, XGBoost, LightAutoML ]
+  Computer Vision: [ OpenCV, YOLO, InsightFace, MediaPipe ]
+  NLP:             [ LLMs, Transformers, spaCy, NLTK ]
+  AI Tooling:      [ MCP ]
+  Data:            [ Pandas, NumPy, SciPy, Jupyter, Matplotlib, Tableau ]
 
 Quantitative Finance:
-  Modeling:     [ Time-series forecasting, Statistical modeling, Predictive analytics ]
-  Trading:      [ Backtesting, Strategy simulation ]
-  Risk:         [ Risk metrics, Performance evaluation ]
-  Data:         [ Financial data analysis, Feature engineering ]
+  Modeling:        [ Time-series forecasting, Statistical modeling, Predictive analytics ]
+  Backtesting:     [ Walk-forward testing, Trading costs, Bootstrap significance tests ]
+  Trading Systems: [ Limit order books, Matching engines, FIX 4.4, Market data feeds ]
+  Risk:            [ Fraud and risk analytics, Risk metrics, Performance evaluation ]
 
-Frontend:
-  Stack:      [ React, Tailwind CSS]
+Frontend_and_Mobile:
+  Web:    [ React, Tailwind CSS ]
+  Mobile: [ iOS ]
 
 Backend:
-  Frameworks: [ Spring Boot, FastAPI, Flask ]
-  Databases:  [ PostgreSQL, MySQL, Redis, SQLite ]
+  Frameworks:   [ Spring Boot, Flask, FastAPI ]
+  Architecture: [ Event-driven systems, Microservices, REST APIs ]
+  Streaming:    [ Kafka, ZeroMQ, WebSockets ]
+  SQL:          [ PostgreSQL, MySQL, SQLite, Snowflake, Trino ]
+  NoSQL:        [ Redis, Firebase, Cassandra ]
 
 Cloud_and_Infra:
-  Platforms:           [ AWS, GCP ]
-  Containers:          [ Docker, Kubernetes ]
-  CI/CD:               [ GitHub Actions, Maven, Gradle ]
-  IAC:                 [ Terraform ]
-  Messaging/Streaming: [ Kafka, WebSockets ]
-  Caching:             [ Redis ]
-  Architecture:        [ Event-driven systems, Microservices, REST APIs ]
+  AWS:           [ ECS, EC2, Lambda, RDS, S3, Route 53, SageMaker ]
+  Other Clouds:  [ GCP ]
+  Containers:    [ Docker, Kubernetes ]
+  CI/CD:         [ GitHub Actions, AWS CodePipeline ]
+  Build:         [ Maven, Gradle ]
+  IaC:           [ Terraform ]
+  Observability: [ Grafana, Splunk ]
+
+Testing: [ PyTest, Cucumber, Postman, A/B testing ]
 ```
 
 ---
