@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> குறித்தது கூறாமைக் கொள்வாரோ டேனை உறுப்போ ரனையரால் வேறு.  
+> அற்றம் மறைக்கும் பெருமை சிறுமைதான் குற்றமே கூறி விடும்.  
 >
-> *Who reads what's shown by signs, though words unspoken be, In form may seem as other men, in function nobler far is he.*
+> *Greatness will hide a neighbour's shame; Meanness his faults to all the world proclaim.*
 
-*குறிப்பறிதல் · பொருட்பால்*  
-<sub>Kural #704 · December 30, 2026</sub>
+*பெருமை · பொருட்பால்*  
+<sub>Kural #980 · December 31, 2026</sub>
 <!-- KURAL:END -->
 
 
