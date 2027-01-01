@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> அற்றம் மறைக்கும் பெருமை சிறுமைதான் குற்றமே கூறி விடும்.  
+> மனமாணா உட்பகை தோன்றின் இனமாணா ஏதம் பலவும் தரும்.  
 >
-> *Greatness will hide a neighbour's shame; Meanness his faults to all the world proclaim.*
+> *If secret enmities arise that minds pervert, Then even kin unkind will work thee grievous hurt.*
 
-*பெருமை · பொருட்பால்*  
-<sub>Kural #980 · December 31, 2026</sub>
+*உட்பகை · பொருட்பால்*  
+<sub>Kural #884 · January 01, 2027</sub>
 <!-- KURAL:END -->
 
 
