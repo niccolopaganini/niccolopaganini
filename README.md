@@ -22,12 +22,12 @@
 <!-- KURAL:START -->
 ### 📜 Thirukkural of the Day
 
-> மனமாணா உட்பகை தோன்றின் இனமாணா ஏதம் பலவும் தரும்.  
+> உற்றநோய் நீக்கி உறாஅமை முற்காக்கும் பெற்றியார்ப் பேணிக் கொளல்.  
 >
-> *If secret enmities arise that minds pervert, Then even kin unkind will work thee grievous hurt.*
+> *Cherish the all-accomplished men as friends, Whose skill the present ill removes, from coming ill defends.*
 
-*உட்பகை · பொருட்பால்*  
-<sub>Kural #884 · January 01, 2027</sub>
+*பெரியாரைத் துணைக்கோடல் · பொருட்பால்*  
+<sub>Kural #442 · January 02, 2027</sub>
 <!-- KURAL:END -->
 
 
